@@ -1,4 +1,6 @@
-# TiendaBackend
+# Tienda: backend
+
+API REST en Spring Boot de una tienda de papelería con lista de deseos e histórico de acciones. La usa el frontend en Angular [tienda-frontend](https://github.com/yasminmontoya/tienda-frontend).
 
 Este proyecto se realizó con: 
 
@@ -8,7 +10,7 @@ Este proyecto se realizó con:
 
 ## Base de datos
 
-Para la base de datos se utilizó `MYSQL` con XAAMP, se debe modificar los datos de usuario y contraseña en el archivo aplication.properties si son diferentes a:
+Para la base de datos se utilizó `MYSQL` con XAMPP, se debe modificar los datos de usuario y contraseña en el archivo application.properties si son diferentes a:
 
 `username = root`
 `password = (vacío)`
@@ -32,3 +34,7 @@ Para la API se usaron las siguientes rutas:
 `http://localhost:8080/api/v1/deseos`
 
 `http://localhost:8080/api/v1/historico`
+
+## Autora
+
+Yasmin Montoya · [GitHub](https://github.com/yasminmontoya)
